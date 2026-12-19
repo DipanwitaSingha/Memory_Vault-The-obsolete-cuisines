@@ -1,0 +1,6 @@
+{
+  "name": "ANDAAZ SE — The Forgotten Flavours of India",
+  "description": "A digital museum and AI-assisted preservation archive for traditional Indian recipes, regional food histories, family recordings, and ancestral cooking techniques.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

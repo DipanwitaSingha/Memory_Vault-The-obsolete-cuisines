@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #FAF6F0;
+  --color-parchment: #F2EBE0;
+  --color-alabaster: #FFFDF9;
+  --color-ink: #261811;
+  --color-ink-secondary: #5C4738;
+  --color-ink-muted: #7B6655;
+  --color-terracotta: #9A3B26;
+  --color-terracotta-dark: #7D2D1C;
+  --color-turmeric: #B57C1D;
+  --color-cardamom: #3B5941;
+  --color-rule: rgba(38, 24, 17, 0.13);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF6F0;
+    color: #261811;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.editorial-rule {
+  border-color: rgba(38, 24, 17, 0.13);
+}
+
+.alpana-bg {
+  background-image: radial-gradient(rgba(154, 59, 38, 0.08) 1px, transparent 1px),
+    radial-gradient(rgba(181, 124, 29, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.textile-border {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(154, 59, 38, 0.35) 0px,
+    rgba(154, 59, 38, 0.35) 8px,
+    transparent 8px,
+    transparent 12px,
+    rgba(181, 124, 29, 0.35) 12px,
+    rgba(181, 124, 29, 0.35) 16px,
+    transparent 16px,
+    transparent 20px
+  );
+  height: 2px;
+}
+
+.drop-cap::first-letter {
+  font-family: var(--font-serif);
+  font-size: 3.15rem;
+  font-weight: 500;
+  line-height: 0.85;
+  float: left;
+  margin-right: 0.65rem;
+  margin-top: 0.25rem;
+  color: #9A3B26;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F2EBE0;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(38, 24, 17, 0.22);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(38, 24, 17, 0.35);
+}
